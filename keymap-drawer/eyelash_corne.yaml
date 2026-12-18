@@ -271,19 +271,19 @@ combos:
   k: {t: '*', s: '%'}
   l: [QWERTY, NUMBER]
 - p: [22, 25]
-  k: '{'
+  k: '['
   l: [QWERTY]
 - p: [23, 25]
-  k: {t: '}', h: Gui+RSHFT}
+  k: {t: ']', h: Gui+RSHFT}
   l: [QWERTY]
 - p: [17, 15]
   k: {t: '#', h: Gui+LSHFT}
   l: [QWERTY]
 - p: [23, 38]
-  k: '['
+  k: '!'
   l: [QWERTY]
 - p: [23, 39]
-  k: ']'
+  k: '@'
   l: [QWERTY]
 - p: [8, 9]
   k: '='
