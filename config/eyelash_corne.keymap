@@ -213,14 +213,14 @@
         };
 
         LCBR {
-            bindings = <&kp LBRC>;
+            bindings = <&kp LEFT_BRACKET>;
             key-positions = <22 25>;
             timeout-ms = <25>;
             layers = <0>;
         };
 
         rcbr {
-            bindings = <&hm_r RG(RSHFT) RBRC>;
+            bindings = <&hm_r RG(RSHFT) RIGHT_BRACKET>;
             key-positions = <23 25>;
             layers = <0>;
             timeout-ms = <25>;
@@ -233,15 +233,15 @@
             layers = <0>;
         };
 
-        lbkt2 {
-            bindings = <&kp LBKT>;
+        excl {
+            bindings = <&kp EXCL>;
             key-positions = <23 38>;
             timeout-ms = <25>;
             layers = <0>;
         };
 
-        rbkt2 {
-            bindings = <&kp RBKT>;
+        atr {
+            bindings = <&kp AT_SIGN>;
             key-positions = <23 39>;
             timeout-ms = <25>;
             layers = <0>;
